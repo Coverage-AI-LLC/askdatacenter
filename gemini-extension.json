@@ -1,0 +1,11 @@
+{
+  "name": "askdatacenter",
+  "version": "1.0.0",
+  "description": "Search, read and publish public datasets on askdatacenter.com: government, economic and location data with sources and versions.",
+  "mcpServers": {
+    "askdatacenter": {
+      "httpUrl": "https://askdatacenter.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
