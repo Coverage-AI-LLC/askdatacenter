@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "langchain-askdatacenter"
+version = "0.1.0"
+description = "LangChain tools and retriever for askdatacenter.com: search and read free public datasets"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["langchain-core>=0.3", "askdatacenter>=0.1.0"]
+keywords = ["langchain", "open data", "public data", "datasets", "statistics", "agents", "askdatacenter"]
+
+[project.optional-dependencies]
+test = ["pytest", "pytest-asyncio", "langchain-tests"]
+
+[project.urls]
+Homepage = "https://askdatacenter.com"
+Documentation = "https://github.com/Coverage-AI-LLC/askdatacenter/tree/main/python/langchain-askdatacenter"
+Source = "https://github.com/Coverage-AI-LLC/askdatacenter"
+
+[tool.hatch.build.targets.wheel]
+packages = ["langchain_askdatacenter"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"

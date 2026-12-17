@@ -12,4 +12,14 @@ Then ask, for example: "Find US monthly unemployment rates on askdatacenter and 
 - Publishing a dataset or a fix asks you to sign in once in the browser.
 - Same server for other apps: add `https://askdatacenter.com/mcp` as a custom connector (Claude, ChatGPT, Grok, Perplexity) or run `claude mcp add --transport http askdatacenter https://askdatacenter.com/mcp`.
 
+## Python, LangChain, LlamaIndex
+
+```
+pip install askdatacenter                    # plain Python client (search, get, read_csv)
+pip install langchain-askdatacenter          # LangChain tools + retriever
+pip install llama-index-tools-askdatacenter  # LlamaIndex tool spec
+```
+
+Code and examples: [python/](python/).
+
 API docs: https://askdatacenter.com/docs

@@ -1,0 +1,20 @@
+# Publishes one Python package to PyPI with Trusted Publishing (no token).
+# Tag: askdatacenter-v0.1.0, langchain-askdatacenter-v0.1.0 or llama-index-tools-askdatacenter-v0.1.0
+name: publish-python
+on:
+  push:
+    tags: ["askdatacenter-v*", "langchain-askdatacenter-v*", "llama-index-tools-askdatacenter-v*"]
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Build
+        run: |
+          pkg="${GITHUB_REF_NAME%-v*}"
+          uv build --out-dir dist "python/$pkg"
+      - uses: pypa/gh-action-pypi-publish@release/v1

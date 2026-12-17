@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "askdatacenter"
+version = "0.1.0"
+description = "Search and read free public datasets (BLS, Census, Fed, Eurostat and more) on askdatacenter.com"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = ["httpx>=0.24"]
+keywords = ["open data", "public data", "datasets", "economics", "statistics", "mcp", "askdatacenter"]
+classifiers = ["Programming Language :: Python :: 3", "Topic :: Scientific/Engineering :: Information Analysis"]
+
+[project.optional-dependencies]
+pandas = ["pandas>=1.5"]
+
+[project.urls]
+Homepage = "https://askdatacenter.com"
+Documentation = "https://askdatacenter.com/docs"
+Source = "https://github.com/Coverage-AI-LLC/askdatacenter"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/askdatacenter"]
