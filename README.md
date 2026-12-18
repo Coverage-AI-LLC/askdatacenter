@@ -1,4 +1,6 @@
 # askdatacenter for Gemini CLI
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-coverage-ai-llc-askdatacenter-fec8895f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-coverage-ai-llc-askdatacenter-fec8895f)
+
 
 Search and read public datasets from [askdatacenter.com](https://askdatacenter.com) inside Gemini CLI.
 
